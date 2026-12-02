@@ -1,29 +1,29 @@
 {
-  "version": "1.349.0",
-  "notes": "Journal to a folder on the Mac; AI report paused",
-  "pub_date": "2026-12-01T23:59:11.711Z",
+  "version": "1.350.0",
+  "notes": "Private Today for friends; leaderboard switch and cascade; Breathe drop-downs",
+  "pub_date": "2026-12-02T03:02:36.416Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTQ1TVlacjFHNy9PWFVLeUR6MzQwRXprdTl6S2djbGNONWxJS3lCanNJTWxLN21udU1ZTDdpa09ydnVhMGRoL1FVbkVhcUpNVnZZTFRVWHQ3c1Jsd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY5NTAzCWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM0OS4wCmh2bE5RM0IvOVlkVmxtdHhJWlZzMjBCNmIwWGE1alVxaW9McGkrT3hKcksvcEZHOEdscVZqejJIU0tIVGp3a0c1cUpUMDd0Z0VKNWw3Wll5cTlxbUJBPT0K",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.349.0/Habits-1.349.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcSt5bDBZZjljZGJLWGp5MER3aWJjNHppc2FiU0w2aGFOZ0FQN0VJUXMwVkhtdmlrZitETE1NSlNzbTFBK0hPSWlxQ2dJL2gxdk9YYi9YeW9QR081cndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgwNTE5CWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM1MC4wCi9ESnhzblZQZWZ0MUprNmxlZDZLeVpoRm1WT21QVDFEUFVyNnByZkZaMG5wWUs3UGErV1REUk01UnY5TUY2a3kwR05iQ1ZJTFhBNHJMa0xoKzVsR0FBPT0K",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.350.0/Habits-1.350.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTQ1TVlacjFHNy9PWFVLeUR6MzQwRXprdTl6S2djbGNONWxJS3lCanNJTWxLN21udU1ZTDdpa09ydnVhMGRoL1FVbkVhcUpNVnZZTFRVWHQ3c1Jsd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY5NTAzCWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM0OS4wCmh2bE5RM0IvOVlkVmxtdHhJWlZzMjBCNmIwWGE1alVxaW9McGkrT3hKcksvcEZHOEdscVZqejJIU0tIVGp3a0c1cUpUMDd0Z0VKNWw3Wll5cTlxbUJBPT0K",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.349.0/Habits-1.349.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcSt5bDBZZjljZGJLWGp5MER3aWJjNHppc2FiU0w2aGFOZ0FQN0VJUXMwVkhtdmlrZitETE1NSlNzbTFBK0hPSWlxQ2dJL2gxdk9YYi9YeW9QR081cndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgwNTE5CWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM1MC4wCi9ESnhzblZQZWZ0MUprNmxlZDZLeVpoRm1WT21QVDFEUFVyNnByZkZaMG5wWUs3UGErV1REUk01UnY5TUY2a3kwR05iQ1ZJTFhBNHJMa0xoKzVsR0FBPT0K",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.350.0/Habits-1.350.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1347000,
-    "versionName": "0.1.349",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.349.0/Habits-1.349.0.apk",
+    "versionName": "0.1.350",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.350.0/Habits-1.350.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.349.0/Habits-1.349.0-web.zip",
-      "sha256": "b3c92e5f7a84b56c40df2e21387fb770ff45b865d6470869fe0e63acc220075e",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.350.0/Habits-1.350.0-web.zip",
+      "sha256": "64caae973d2d41cc3725f18d596e4e75fe31e1cc5a671ea3393bcbadef424bed",
       "minBuild": 1347000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.349.0/Habits-1.349.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.349.0/Habits-1.349.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.350.0/Habits-1.350.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.350.0/Habits-1.350.0.apk"
   }
 }

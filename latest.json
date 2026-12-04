@@ -1,29 +1,29 @@
 {
-  "version": "1.352.0",
-  "notes": "Template lock: lock your habits for 7 days, 30 days or custom; cancelling takes a 24-hour wait",
-  "pub_date": "2026-12-03T14:23:25.849Z",
+  "version": "1.353.0",
+  "notes": "Pomodoro focus topics, stats and full-screen timer; work habits fill from focus time; habit weights and partial progress",
+  "pub_date": "2026-12-04T15:01:43.977Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTg0L1JqdTFkd0JaVnNCKzRMbURIT0R2ampmdmx2NHlhWmtXV0NxUTFPT2swRGFCNnBBMWhtVTl5WmlwV3MxY0xGL3VnM1l3ZUxrbFhTSEhob2RtVlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3NzYyCWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM1Mi4wCnJxQXVXQUxIYXI0MjExZVZhRVVYeWJyaHh1T2RzS21KeCtaOWUxbEhRV0dWcGEvMEx4QXBTM2NZM2t6d2VaTktkSHNIVWNMRldnLy9hMFRxRGVXY0R3PT0K",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.352.0/Habits-1.352.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTNWWjM3QnVVMVV1R09la1NzbTdPdlk4UmFYWGtoM3kvaUdUN1NzNEUxWGJDWlQ1N1FmUFFGa1FhK0tLaGI2WWdhVkJZNXF1cE5ZbGxyQ2xZQ0c3QlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2NDU2CWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM1My4wCm5YMWxtL0J0S2VYNUh6TkFjNVZwaitRV0tHWkRQYThDMjNiNlA0MmQyWVNxbEQvbUF6SzR3WUpyZ2loUlZ2NFQzSUhUQ3gycldBM2xVZ0h1d3RXQURRPT0K",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.353.0/Habits-1.353.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTg0L1JqdTFkd0JaVnNCKzRMbURIT0R2ampmdmx2NHlhWmtXV0NxUTFPT2swRGFCNnBBMWhtVTl5WmlwV3MxY0xGL3VnM1l3ZUxrbFhTSEhob2RtVlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3NzYyCWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM1Mi4wCnJxQXVXQUxIYXI0MjExZVZhRVVYeWJyaHh1T2RzS21KeCtaOWUxbEhRV0dWcGEvMEx4QXBTM2NZM2t6d2VaTktkSHNIVWNMRldnLy9hMFRxRGVXY0R3PT0K",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.352.0/Habits-1.352.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTNWWjM3QnVVMVV1R09la1NzbTdPdlk4UmFYWGtoM3kvaUdUN1NzNEUxWGJDWlQ1N1FmUFFGa1FhK0tLaGI2WWdhVkJZNXF1cE5ZbGxyQ2xZQ0c3QlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2NDU2CWZpbGU6SGFiaXRzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjM1My4wCm5YMWxtL0J0S2VYNUh6TkFjNVZwaitRV0tHWkRQYThDMjNiNlA0MmQyWVNxbEQvbUF6SzR3WUpyZ2loUlZ2NFQzSUhUQ3gycldBM2xVZ0h1d3RXQURRPT0K",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.353.0/Habits-1.353.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1347000,
-    "versionName": "0.1.352",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.352.0/Habits-1.352.0.apk",
+    "versionName": "0.1.353",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.353.0/Habits-1.353.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.352.0/Habits-1.352.0-web.zip",
-      "sha256": "29fc8026619b0f7a6bbfb3e5cd865f76245634ca43cfe5af1e215c95e4d5f687",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.353.0/Habits-1.353.0-web.zip",
+      "sha256": "986b2b3d6e90b38391dbfbec6ad81348249b0258ab4510f6d41b296a2a81051a",
       "minBuild": 1347000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.352.0/Habits-1.352.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.352.0/Habits-1.352.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.353.0/Habits-1.353.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.353.0/Habits-1.353.0.apk"
   }
 }

@@ -1,29 +1,29 @@
 {
-  "version": "1.368.0",
-  "notes": "Pomodoro can block chosen apps during focus (Habits+, Android)",
-  "pub_date": "2026-12-05T07:07:21.794Z",
+  "version": "1.369.0",
+  "notes": "Block-apps picker: Social and video in one tap; app blocking turns on properly; phone apps renamed RSHabits",
+  "pub_date": "2026-12-05T15:04:43.179Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXgxUHZyQjYrckpxZTlLblQyRkhlRnlTZ1FKNlMvSTZCcm1tTGxpdUZUbjV4M3QwMmZ0YkI2amp5c1ZPZjBCcVVnVElXNCtNdm0zR2tocDZGem13WHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU0Mzk5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY4LjAKK1VITE5lbHlOV2NnaWNFdlhzREpJb2lwSGwyWDhtNDVpOFo5WTlRd3d3QlRHT0ZEL3JURGkybEwrdDNrLzFSbGF3WnNQRXRuU256RjJDa3JBeUdJQkE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVtVFhqVDhLSXJiZEVIbXRZdG9LdUNad2ZjYkRsSW1hemRYcVdwZVBOZHdVUjlPMlRUM29yTkRJTEVMVzhUVzJtaFhRLzFpOE5sMkhDQXp1SnRZNGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgzMDE2CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY5LjAKc21xcWVmQ2JwcTFPMFl6Z21CL1RrS2owT3JvS0xqRmhmc2ZYTG9ObnNOREtRbFpRck11UjJMYlVpYWZLbUVtL29adldVZ1RSWTZKeXVLWGlQR2ttQUE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.369.0/Habits-1.369.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXgxUHZyQjYrckpxZTlLblQyRkhlRnlTZ1FKNlMvSTZCcm1tTGxpdUZUbjV4M3QwMmZ0YkI2amp5c1ZPZjBCcVVnVElXNCtNdm0zR2tocDZGem13WHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU0Mzk5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY4LjAKK1VITE5lbHlOV2NnaWNFdlhzREpJb2lwSGwyWDhtNDVpOFo5WTlRd3d3QlRHT0ZEL3JURGkybEwrdDNrLzFSbGF3WnNQRXRuU256RjJDa3JBeUdJQkE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVtVFhqVDhLSXJiZEVIbXRZdG9LdUNad2ZjYkRsSW1hemRYcVdwZVBOZHdVUjlPMlRUM29yTkRJTEVMVzhUVzJtaFhRLzFpOE5sMkhDQXp1SnRZNGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgzMDE2CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY5LjAKc21xcWVmQ2JwcTFPMFl6Z21CL1RrS2owT3JvS0xqRmhmc2ZYTG9ObnNOREtRbFpRck11UjJMYlVpYWZLbUVtL29adldVZ1RSWTZKeXVLWGlQR2ttQUE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.369.0/Habits-1.369.0-mac-update.app.tar.gz"
     }
   },
   "android": {
-    "versionCode": 1368000,
-    "versionName": "0.1.368",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0.apk",
+    "versionCode": 1369000,
+    "versionName": "0.1.369",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.369.0/Habits-1.369.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0-web.zip",
-      "sha256": "674095e477fe2eb60bca496b5d23a65b0465ec5ca48009cd5d62af3ced5d79c1",
-      "minBuild": 1368000
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.369.0/Habits-1.369.0-web.zip",
+      "sha256": "fa7c61b43966a4d3a2d284975108adf6d5110dac47de7c13567fc4fce50e9f50",
+      "minBuild": 1369000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.369.0/Habits-1.369.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.369.0/Habits-1.369.0.apk"
   }
 }

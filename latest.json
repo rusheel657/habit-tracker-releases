@@ -1,29 +1,29 @@
 {
-  "version": "1.361.0",
-  "notes": "New setup: sign up first, a short survey, the Habits+ page, a habit picker built from your answers, priority habits and a send-off. Plus Breathe, Messages, Pomodoro, date and time fields, and animation fixes.",
-  "pub_date": "2026-12-05T04:45:01.643Z",
+  "version": "1.362.0",
+  "notes": "Fixed: a work habit's bar on Today and the Pomodoro stopwatch now show the same time.",
+  "pub_date": "2026-12-05T04:55:08.908Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTNUbWtGcENSWWJZTmMrZDR2T2Q4eGlUUW1NV3dsall1cjEwb1hMUGJlcDllSTA2SXE0cnB4TlFjY2R2QkVRQmlBYUNhWkxtUzJMT214SmUxVlVSUWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ1ODYxCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYxLjAKcjBqa0l0ZHc1TWVqY0JlMldjYWl3REhEeE9iUHJhMTN1bTdtaUNlNEp0Mk5oZld2WFRmRkNEb2VJMFAxd0ZLbjYyVjcxTnp4QWxDZUphYkhqVnRoQ2c9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.361.0/Habits-1.361.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTFrRWNzTlJPVVpVek0zOE5yLzJScFE4OGFkZEdYQ01hSGFhQVF0U1BkWTNZV0xHNXduMEh3eGMzZTFMa1BLWWs0N2lnZUFyNzdVYjQ2TFY1ZTRaZlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDY3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYyLjAKTGFUZmFwL0pFY09VZEFCbzMvNEdGUHcwbk1GOEkvY2tMM3V5N3I2VlRtSEl4aDdKbHlzU3RBUFl0NTZtdWJsZmtUOGNCL2VnM3ZER2ZtdVFkQkIxQmc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTNUbWtGcENSWWJZTmMrZDR2T2Q4eGlUUW1NV3dsall1cjEwb1hMUGJlcDllSTA2SXE0cnB4TlFjY2R2QkVRQmlBYUNhWkxtUzJMT214SmUxVlVSUWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ1ODYxCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYxLjAKcjBqa0l0ZHc1TWVqY0JlMldjYWl3REhEeE9iUHJhMTN1bTdtaUNlNEp0Mk5oZld2WFRmRkNEb2VJMFAxd0ZLbjYyVjcxTnp4QWxDZUphYkhqVnRoQ2c9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.361.0/Habits-1.361.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTFrRWNzTlJPVVpVek0zOE5yLzJScFE4OGFkZEdYQ01hSGFhQVF0U1BkWTNZV0xHNXduMEh3eGMzZTFMa1BLWWs0N2lnZUFyNzdVYjQ2TFY1ZTRaZlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDY3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYyLjAKTGFUZmFwL0pFY09VZEFCbzMvNEdGUHcwbk1GOEkvY2tMM3V5N3I2VlRtSEl4aDdKbHlzU3RBUFl0NTZtdWJsZmtUOGNCL2VnM3ZER2ZtdVFkQkIxQmc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1358000,
-    "versionName": "0.1.361",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.361.0/Habits-1.361.0.apk",
+    "versionName": "0.1.362",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.361.0/Habits-1.361.0-web.zip",
-      "sha256": "d5b44224266203d24cb3098250bb0a6670d19887f3d5c9e8f3d5865ff640d97b",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0-web.zip",
+      "sha256": "5642090210e71f600046b7eb8012bfd2877b68ccd8d1fa0a45b37dcc5104c3d4",
       "minBuild": 1358000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.361.0/Habits-1.361.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.361.0/Habits-1.361.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0.apk"
   }
 }

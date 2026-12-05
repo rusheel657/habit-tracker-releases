@@ -1,29 +1,29 @@
 {
-  "version": "1.367.0",
-  "notes": "Cleaner Post proof sheet; alarm Tick a habit switch",
-  "pub_date": "2026-12-05T06:39:42.063Z",
+  "version": "1.368.0",
+  "notes": "Pomodoro can block chosen apps during focus (Habits+, Android)",
+  "pub_date": "2026-12-05T07:07:21.794Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTk2cEI0NU15d1JqYkVzSk1URmF3YmRyVVVKVDRFZnB3YmNQVlpMaGNlamJ1SGZ3R252WlN4azlzRjVVM09YRWRuQUlFWFhUd3p6MU4yeDJ3YlZtQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzM5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY3LjAKa3A3TXdobEEyZzVXSHY2N0VTeTBkQ3RtekNXaTNGcENzdThoM2hxZS9iSDFJZWQ0aXZyUzJrRS9IajhDajFsNjJPS3dpd0wwUSsvdmlTS3NIVzZ4QkE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.367.0/Habits-1.367.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXgxUHZyQjYrckpxZTlLblQyRkhlRnlTZ1FKNlMvSTZCcm1tTGxpdUZUbjV4M3QwMmZ0YkI2amp5c1ZPZjBCcVVnVElXNCtNdm0zR2tocDZGem13WHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU0Mzk5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY4LjAKK1VITE5lbHlOV2NnaWNFdlhzREpJb2lwSGwyWDhtNDVpOFo5WTlRd3d3QlRHT0ZEL3JURGkybEwrdDNrLzFSbGF3WnNQRXRuU256RjJDa3JBeUdJQkE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTk2cEI0NU15d1JqYkVzSk1URmF3YmRyVVVKVDRFZnB3YmNQVlpMaGNlamJ1SGZ3R252WlN4azlzRjVVM09YRWRuQUlFWFhUd3p6MU4yeDJ3YlZtQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzM5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY3LjAKa3A3TXdobEEyZzVXSHY2N0VTeTBkQ3RtekNXaTNGcENzdThoM2hxZS9iSDFJZWQ0aXZyUzJrRS9IajhDajFsNjJPS3dpd0wwUSsvdmlTS3NIVzZ4QkE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.367.0/Habits-1.367.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXgxUHZyQjYrckpxZTlLblQyRkhlRnlTZ1FKNlMvSTZCcm1tTGxpdUZUbjV4M3QwMmZ0YkI2amp5c1ZPZjBCcVVnVElXNCtNdm0zR2tocDZGem13WHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU0Mzk5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzY4LjAKK1VITE5lbHlOV2NnaWNFdlhzREpJb2lwSGwyWDhtNDVpOFo5WTlRd3d3QlRHT0ZEL3JURGkybEwrdDNrLzFSbGF3WnNQRXRuU256RjJDa3JBeUdJQkE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0-mac-update.app.tar.gz"
     }
   },
   "android": {
-    "versionCode": 1366000,
-    "versionName": "0.1.367",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.367.0/Habits-1.367.0.apk",
+    "versionCode": 1368000,
+    "versionName": "0.1.368",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.367.0/Habits-1.367.0-web.zip",
-      "sha256": "74fadbe75fcefc6c1bd3ea966034f87e16d8e7a382d5e0d46e225c0919227f90",
-      "minBuild": 1366000
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0-web.zip",
+      "sha256": "674095e477fe2eb60bca496b5d23a65b0465ec5ca48009cd5d62af3ced5d79c1",
+      "minBuild": 1368000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.367.0/Habits-1.367.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.367.0/Habits-1.367.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.368.0/Habits-1.368.0.apk"
   }
 }

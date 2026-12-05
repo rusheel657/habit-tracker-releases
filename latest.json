@@ -1,29 +1,29 @@
 {
-  "version": "1.362.0",
-  "notes": "Fixed: a work habit's bar on Today and the Pomodoro stopwatch now show the same time.",
-  "pub_date": "2026-12-05T04:55:08.908Z",
+  "version": "1.363.0",
+  "notes": "Redo setup hides the tab bar on phones; scrolling up a chat no longer refreshes",
+  "pub_date": "2026-12-05T05:01:36.355Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTFrRWNzTlJPVVpVek0zOE5yLzJScFE4OGFkZEdYQ01hSGFhQVF0U1BkWTNZV0xHNXduMEh3eGMzZTFMa1BLWWs0N2lnZUFyNzdVYjQ2TFY1ZTRaZlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDY3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYyLjAKTGFUZmFwL0pFY09VZEFCbzMvNEdGUHcwbk1GOEkvY2tMM3V5N3I2VlRtSEl4aDdKbHlzU3RBUFl0NTZtdWJsZmtUOGNCL2VnM3ZER2ZtdVFkQkIxQmc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTBwUkVzUE5ab3F2TEs1SEZBVE1KbGVqL2E1a2U1eERrb1pqSmJ1cjAzMVRGZzN4TXNPVHVIeFVBUEpKdU5UWDlUR2pQK3dBZmFxbnEyVUU5ai9PYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2ODU4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYzLjAKbmhqVjZvS0g0V3pZQ3V3ZWdzWmZpalhLWXVhamlYeGpVY1FvR1JBUWdVbkpzNjd3VHcyU1RYVzcvMm9KR1FpeFpWd0JiOCtlTlN0VEl3ZW5hQW1sRGc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.363.0/Habits-1.363.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTFrRWNzTlJPVVpVek0zOE5yLzJScFE4OGFkZEdYQ01hSGFhQVF0U1BkWTNZV0xHNXduMEh3eGMzZTFMa1BLWWs0N2lnZUFyNzdVYjQ2TFY1ZTRaZlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDY3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYyLjAKTGFUZmFwL0pFY09VZEFCbzMvNEdGUHcwbk1GOEkvY2tMM3V5N3I2VlRtSEl4aDdKbHlzU3RBUFl0NTZtdWJsZmtUOGNCL2VnM3ZER2ZtdVFkQkIxQmc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTBwUkVzUE5ab3F2TEs1SEZBVE1KbGVqL2E1a2U1eERrb1pqSmJ1cjAzMVRGZzN4TXNPVHVIeFVBUEpKdU5UWDlUR2pQK3dBZmFxbnEyVUU5ai9PYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2ODU4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzYzLjAKbmhqVjZvS0g0V3pZQ3V3ZWdzWmZpalhLWXVhamlYeGpVY1FvR1JBUWdVbkpzNjd3VHcyU1RYVzcvMm9KR1FpeFpWd0JiOCtlTlN0VEl3ZW5hQW1sRGc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.363.0/Habits-1.363.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1358000,
-    "versionName": "0.1.362",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0.apk",
+    "versionName": "0.1.363",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.363.0/Habits-1.363.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0-web.zip",
-      "sha256": "5642090210e71f600046b7eb8012bfd2877b68ccd8d1fa0a45b37dcc5104c3d4",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.363.0/Habits-1.363.0-web.zip",
+      "sha256": "cbc632f41db55e1bbce88eef3f5d45bb872f87d3893300d8f8d7466386e15c4f",
       "minBuild": 1358000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.362.0/Habits-1.362.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.363.0/Habits-1.363.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.363.0/Habits-1.363.0.apk"
   }
 }

@@ -1,29 +1,29 @@
 {
-  "version": "1.373.0",
-  "notes": "Liquid glass buttons, message menu stays open when held, app blocking works on Xiaomi phones",
-  "pub_date": "2026-12-05T19:29:33.067Z",
+  "version": "1.374.0",
+  "notes": "Glass Today with hop-and-sink ticks, new tab bar with named pill, glass goals, Manage habits and leaderboards",
+  "pub_date": "2026-12-05T21:54:16.369Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXpKVlRQdGp4aWIzRHhtMmJBK0FYenBubGYxWnJDUUFHOGlydzZrUnQrTjltUTdmRFp2c1ZjL2dsdEJTanVSSWQzR0taY29rbFdMajEyS3JYdlJIWndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4OTI0CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzczLjAKSHNJc29YWDBTU2c0MmNEaGZTLy9wbHh1dUZWZTEvblZiWXhkSjdQbExqYklOTVhjQ0Q3ZlN6UnRVS2UwelV2UGFIbjFiOUhMMHNNcDJtbVFMcGlVQVE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.373.0/Habits-1.373.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXlnU2RGNTVJZXZmVC9hOGxlby9OYU9lenRzSUhmSmYwakRaanlGcjdTbkRIbXAwaGw2VlFSZEVkK01tTkdrWTdJYWJNNDNIZnJSaWxHdm42amJYdndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA3NjA3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzc0LjAKWk4raXVpN3RyMXBDMVI3NW5UTmk0ZFZVcmNmcHZsMUYxclhpY1QvQWVXR3RIcVZRdU1rdkUvME9LeC9jSFNzcGRBK0dwSDYvM2ZUbFNtaUFaMGJoQmc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.374.0/Habits-1.374.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXpKVlRQdGp4aWIzRHhtMmJBK0FYenBubGYxWnJDUUFHOGlydzZrUnQrTjltUTdmRFp2c1ZjL2dsdEJTanVSSWQzR0taY29rbFdMajEyS3JYdlJIWndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4OTI0CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzczLjAKSHNJc29YWDBTU2c0MmNEaGZTLy9wbHh1dUZWZTEvblZiWXhkSjdQbExqYklOTVhjQ0Q3ZlN6UnRVS2UwelV2UGFIbjFiOUhMMHNNcDJtbVFMcGlVQVE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.373.0/Habits-1.373.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXlnU2RGNTVJZXZmVC9hOGxlby9OYU9lenRzSUhmSmYwakRaanlGcjdTbkRIbXAwaGw2VlFSZEVkK01tTkdrWTdJYWJNNDNIZnJSaWxHdm42amJYdndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA3NjA3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzc0LjAKWk4raXVpN3RyMXBDMVI3NW5UTmk0ZFZVcmNmcHZsMUYxclhpY1QvQWVXR3RIcVZRdU1rdkUvME9LeC9jSFNzcGRBK0dwSDYvM2ZUbFNtaUFaMGJoQmc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.374.0/Habits-1.374.0-mac-update.app.tar.gz"
     }
   },
   "android": {
-    "versionCode": 1373000,
-    "versionName": "0.1.373",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.373.0/Habits-1.373.0.apk",
+    "versionCode": 1374000,
+    "versionName": "0.1.374",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.374.0/Habits-1.374.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.373.0/Habits-1.373.0-web.zip",
-      "sha256": "f9975438937c4d2d2cdfc99734033ab641ffa39c4733fdd6aa7b5600e638d7a0",
-      "minBuild": 1373000
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.374.0/Habits-1.374.0-web.zip",
+      "sha256": "bc72eb77a7c1b365314d2d2ee88e9663ed4c6c4eb394f5bcc0113d3a15540a1b",
+      "minBuild": 1374000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.373.0/Habits-1.373.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.373.0/Habits-1.373.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.374.0/Habits-1.374.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.374.0/Habits-1.374.0.apk"
   }
 }

@@ -1,29 +1,29 @@
 {
-  "version": "1.382.0",
-  "notes": "Progress stays after midnight, habit goals warn when out of reach, Pomodoro redesign, square Today tiles",
-  "pub_date": "2026-12-06T02:08:03.640Z",
+  "version": "1.383.0",
+  "notes": "Messages: friends strip with tap to nudge and search, compact chat list; free plan is 10 habits; plain pencil on Today",
+  "pub_date": "2026-12-06T02:25:43.984Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStzVVVEVEhLQWlEcDRRN0VSNnZNaHBmSStDMDVLYjdGYlJ3Z3NZQzErQmV1ajZhenl6TDgxeFAyVkVWMlJMS0ZJc00weTcxWklyYjRJV2RqSUw5a2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyODQwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgyLjAKOHZCOTJoUUdvcjllY2dBbXEwSDQ4Sm10U2dXVWhWRzNsb3Fzc3VuYXlVUW50RFZFQjlZSFpHRXAzUWdRV0ZtUmJtVUtGdjJXNkI1MkZ4Rk1ScitLQWc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTh2ZEc4ekUzMlo2YjcyRm0yNjVRWGVmdzFOaC9UNEE5cWxkN0MrRUFIVmVxU1RHV0tGYVVMWnFwRFRKWU5jSk9HallMdVVPcy9CUlJOYUp2YWUvdlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIzOTAwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgzLjAKU05kNWZIeHdQOTZIUzZrbmdwa0I1Q3loTmRBTFhTL2FmS0h0Rk9DWGxKN3djaDJnVEM5c0ZjVlV2bmNZSVNLT2orMUJMbWdDRW9xcy9qWTFOdVhVQWc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.383.0/Habits-1.383.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStzVVVEVEhLQWlEcDRRN0VSNnZNaHBmSStDMDVLYjdGYlJ3Z3NZQzErQmV1ajZhenl6TDgxeFAyVkVWMlJMS0ZJc00weTcxWklyYjRJV2RqSUw5a2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyODQwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgyLjAKOHZCOTJoUUdvcjllY2dBbXEwSDQ4Sm10U2dXVWhWRzNsb3Fzc3VuYXlVUW50RFZFQjlZSFpHRXAzUWdRV0ZtUmJtVUtGdjJXNkI1MkZ4Rk1ScitLQWc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTh2ZEc4ekUzMlo2YjcyRm0yNjVRWGVmdzFOaC9UNEE5cWxkN0MrRUFIVmVxU1RHV0tGYVVMWnFwRFRKWU5jSk9HallMdVVPcy9CUlJOYUp2YWUvdlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIzOTAwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgzLjAKU05kNWZIeHdQOTZIUzZrbmdwa0I1Q3loTmRBTFhTL2FmS0h0Rk9DWGxKN3djaDJnVEM5c0ZjVlV2bmNZSVNLT2orMUJMbWdDRW9xcy9qWTFOdVhVQWc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.383.0/Habits-1.383.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1375000,
-    "versionName": "0.1.382",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0.apk",
+    "versionName": "0.1.383",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.383.0/Habits-1.383.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0-web.zip",
-      "sha256": "6648e0876c5c9a71b1de79cca332f7fc9c175ce1f09ec45eda3873b72082df47",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.383.0/Habits-1.383.0-web.zip",
+      "sha256": "71291ac0af26b5f1a882479e322ade2479faa0848efe35f09ab3ccafeda0d098",
       "minBuild": 1375000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.383.0/Habits-1.383.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.383.0/Habits-1.383.0.apk"
   }
 }

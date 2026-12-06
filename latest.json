@@ -1,29 +1,29 @@
 {
-  "version": "1.394.0",
-  "notes": "Small polish behind the scenes.",
-  "pub_date": "2026-12-06T19:45:36.794Z",
+  "version": "1.395.0",
+  "notes": "Glass in Appearance (blurred cards, glass week circles, blurred tab bar with Blur and See-through sliders), partner card menu with End partnership, hold any nudge button to write your own, theme particles behind glass",
+  "pub_date": "2026-12-06T20:19:18.841Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXlWc1BHejNWdjBqZ292Y25mNThIMDd1REpPcTJzNHRaSHZoNjZIeVR3dEtmb2d4RlFLT0tZOHJ5bUJacngyZ250cnNQbWlVd1BZbnlIWm0vY0JIV2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2Mjk3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk0LjAKU1U0RWRHdC9rUVg1NGp0VUhveGhNSGxWaEpiWDN3OENVOHlCZnY4UEYyUmlidHhwb0t1L3dlREE4a2d3SFdLUG5qeTJ0cy9zUVljdnYvZ043Mk1UQUE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.394.0/Habits-1.394.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTRXZDNtQTFIeStBMmhpSHA0d3ZvaEtDL2wxcHkrNnI3TEkxNE5ob0lMOVIwRm80QzdVdjJrWnlTQ1pTQWo1UWRmMGNXbkRqVHhwVzJOZmNNeEQwSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg4MzEzCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk1LjAKUXpCeS9US3ErZGlpSmUyb3BVZ0dsTTFiTGE0Q0VPY2pLYUR6N2hnRDZWeTBHUDJZT1FFd3ZpZlhiWG9xUDd5WXZtY1BGaXlTa2NLWHVkYmErZUplREE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.395.0/Habits-1.395.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXlWc1BHejNWdjBqZ292Y25mNThIMDd1REpPcTJzNHRaSHZoNjZIeVR3dEtmb2d4RlFLT0tZOHJ5bUJacngyZ250cnNQbWlVd1BZbnlIWm0vY0JIV2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2Mjk3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk0LjAKU1U0RWRHdC9rUVg1NGp0VUhveGhNSGxWaEpiWDN3OENVOHlCZnY4UEYyUmlidHhwb0t1L3dlREE4a2d3SFdLUG5qeTJ0cy9zUVljdnYvZ043Mk1UQUE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.394.0/Habits-1.394.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTRXZDNtQTFIeStBMmhpSHA0d3ZvaEtDL2wxcHkrNnI3TEkxNE5ob0lMOVIwRm80QzdVdjJrWnlTQ1pTQWo1UWRmMGNXbkRqVHhwVzJOZmNNeEQwSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg4MzEzCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk1LjAKUXpCeS9US3ErZGlpSmUyb3BVZ0dsTTFiTGE0Q0VPY2pLYUR6N2hnRDZWeTBHUDJZT1FFd3ZpZlhiWG9xUDd5WXZtY1BGaXlTa2NLWHVkYmErZUplREE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.395.0/Habits-1.395.0-mac-update.app.tar.gz"
     }
   },
   "android": {
-    "versionCode": 1391000,
-    "versionName": "0.1.394",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.394.0/Habits-1.394.0.apk",
+    "versionCode": 1395000,
+    "versionName": "0.1.395",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.395.0/Habits-1.395.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.394.0/Habits-1.394.0-web.zip",
-      "sha256": "1415c75202f13ff93b31f277adfb7c4bb43a6fc567c014d090ea668faa37cc23",
-      "minBuild": 1391000
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.395.0/Habits-1.395.0-web.zip",
+      "sha256": "f14ea8447372517a2f463a6ab95cf23e23b8881d883de22b3152c1651ce6dcc9",
+      "minBuild": 1395000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.394.0/Habits-1.394.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.394.0/Habits-1.394.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.395.0/Habits-1.395.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.395.0/Habits-1.395.0.apk"
   }
 }

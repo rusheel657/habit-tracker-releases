@@ -1,29 +1,29 @@
 {
-  "version": "1.381.0",
-  "notes": "New partner card with an agreed streak goal, habit settings as tiles, tidier Manage habits, journal page cards",
-  "pub_date": "2026-12-06T01:41:51.920Z",
+  "version": "1.382.0",
+  "notes": "Progress stays after midnight, habit goals warn when out of reach, Pomodoro redesign, square Today tiles",
+  "pub_date": "2026-12-06T02:08:03.640Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlTRC8vZmV3WVVOU3hnaEM0TXJtUmJWWGR2Z3hjTHBXUWFuQ00vWjhLK3kyMFliK3lyS254VUIraUNOcXJwc3Q0aVBEOTlmMC9XUGpkTExwSG55c0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxMjY5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgxLjAKL3lxSXF3SjlESlBvNzFkVnFTY3ErTTJZYTZqbzdkTlhsUHpzTHpLb0dnV05PZVpXUURhdTZ6a1owWitqYmI5RW1ITk96OUxvYTJMZTY4Z0FKV04vQ1E9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStzVVVEVEhLQWlEcDRRN0VSNnZNaHBmSStDMDVLYjdGYlJ3Z3NZQzErQmV1ajZhenl6TDgxeFAyVkVWMlJMS0ZJc00weTcxWklyYjRJV2RqSUw5a2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyODQwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgyLjAKOHZCOTJoUUdvcjllY2dBbXEwSDQ4Sm10U2dXVWhWRzNsb3Fzc3VuYXlVUW50RFZFQjlZSFpHRXAzUWdRV0ZtUmJtVUtGdjJXNkI1MkZ4Rk1ScitLQWc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlTRC8vZmV3WVVOU3hnaEM0TXJtUmJWWGR2Z3hjTHBXUWFuQ00vWjhLK3kyMFliK3lyS254VUIraUNOcXJwc3Q0aVBEOTlmMC9XUGpkTExwSG55c0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxMjY5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgxLjAKL3lxSXF3SjlESlBvNzFkVnFTY3ErTTJZYTZqbzdkTlhsUHpzTHpLb0dnV05PZVpXUURhdTZ6a1owWitqYmI5RW1ITk96OUxvYTJMZTY4Z0FKV04vQ1E9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStzVVVEVEhLQWlEcDRRN0VSNnZNaHBmSStDMDVLYjdGYlJ3Z3NZQzErQmV1ajZhenl6TDgxeFAyVkVWMlJMS0ZJc00weTcxWklyYjRJV2RqSUw5a2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyODQwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgyLjAKOHZCOTJoUUdvcjllY2dBbXEwSDQ4Sm10U2dXVWhWRzNsb3Fzc3VuYXlVUW50RFZFQjlZSFpHRXAzUWdRV0ZtUmJtVUtGdjJXNkI1MkZ4Rk1ScitLQWc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1375000,
-    "versionName": "0.1.381",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0.apk",
+    "versionName": "0.1.382",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0-web.zip",
-      "sha256": "1329698c51320b7c2c3cbf6178a7c52973730be5c9e47a98871dbc5350d09adf",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0-web.zip",
+      "sha256": "6648e0876c5c9a71b1de79cca332f7fc9c175ce1f09ec45eda3873b72082df47",
       "minBuild": 1375000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.382.0/Habits-1.382.0.apk"
   }
 }

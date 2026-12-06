@@ -1,29 +1,29 @@
 {
-  "version": "1.384.0",
-  "notes": "Pick a day in Pomodoro, write your own nudge, nudge from a chat, past days keep their work progress",
-  "pub_date": "2026-12-06T02:37:29.469Z",
+  "version": "1.385.0",
+  "notes": "One tab bar with your profile inside it; focus stats and Analytics count every logged session",
+  "pub_date": "2026-12-06T02:44:42.404Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXo2SnhubHBENDk4YVlNQ0gzK2lTdUlUZGpTd3l0UnpNSjF5MWhNS2V3U0R1TGhtcGZjRXJYc0ZZMHlnVHBIMTY3NlNieldITy9tdVhibFovUFNiK2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI0NjA2CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzg0LjAKSmlqZmZkMHVkMnVyUmNkNGhYTzA2V3JDTGxsdytVWlFNaVdSaHVEMlJCKzc1MUY5Uk51ZTJMemZrUkhxdU9KQU1CS0VZakJDcHp6NVRBWlpGRlJZQlE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.384.0/Habits-1.384.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXc3OWhIWnhYVTQ2L2dKVW1lc2VJY3VkTFlmazRkNWo2QVBqa1Rnak15N054T08wV3lkNUd2SkROOEJVZkFWOW45ZlFDNmh6OVBERC9ORzJhZURsencwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1MDM3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzg1LjAKUDdrckZJUC9QNWpoTlMxendhWU5xZXNZeDRKeE8wMW5EUldUMWdUc3FDKzdyT1M5Z2dDS09Oa3psS2Z3Z2hQZzlOaDkxd2tVc3BtcHdtdWd1Y2N6Q2c9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.385.0/Habits-1.385.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXo2SnhubHBENDk4YVlNQ0gzK2lTdUlUZGpTd3l0UnpNSjF5MWhNS2V3U0R1TGhtcGZjRXJYc0ZZMHlnVHBIMTY3NlNieldITy9tdVhibFovUFNiK2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI0NjA2CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzg0LjAKSmlqZmZkMHVkMnVyUmNkNGhYTzA2V3JDTGxsdytVWlFNaVdSaHVEMlJCKzc1MUY5Uk51ZTJMemZrUkhxdU9KQU1CS0VZakJDcHp6NVRBWlpGRlJZQlE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.384.0/Habits-1.384.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXc3OWhIWnhYVTQ2L2dKVW1lc2VJY3VkTFlmazRkNWo2QVBqa1Rnak15N054T08wV3lkNUd2SkROOEJVZkFWOW45ZlFDNmh6OVBERC9ORzJhZURsencwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1MDM3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzg1LjAKUDdrckZJUC9QNWpoTlMxendhWU5xZXNZeDRKeE8wMW5EUldUMWdUc3FDKzdyT1M5Z2dDS09Oa3psS2Z3Z2hQZzlOaDkxd2tVc3BtcHdtdWd1Y2N6Q2c9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.385.0/Habits-1.385.0-mac-update.app.tar.gz"
     }
   },
   "android": {
-    "versionCode": 1375000,
-    "versionName": "0.1.384",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.384.0/Habits-1.384.0.apk",
+    "versionCode": 1385000,
+    "versionName": "0.1.385",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.385.0/Habits-1.385.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.384.0/Habits-1.384.0-web.zip",
-      "sha256": "336b5b914ba2eb2630f67b48c49e16679b9bddb6cf9bde851987d94422d2ea70",
-      "minBuild": 1375000
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.385.0/Habits-1.385.0-web.zip",
+      "sha256": "2598c87af1ea07e8eb2b130ccf8387051c6bfa11ffce5d1529c4e1a5bd967075",
+      "minBuild": 1385000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.384.0/Habits-1.384.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.384.0/Habits-1.384.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.385.0/Habits-1.385.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.385.0/Habits-1.385.0.apk"
   }
 }

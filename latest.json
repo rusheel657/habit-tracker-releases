@@ -1,29 +1,29 @@
 {
-  "version": "1.391.0",
-  "notes": "New You page top: extras card with today's status, Habits+ and Manage habits tiles. Android: blurred tab bar now stays lined up.",
-  "pub_date": "2026-12-06T19:13:04.835Z",
+  "version": "1.392.0",
+  "notes": "Habits+ tile's gold edge now moves slowly. Android: blurred tab bar stays lined up after changing screen or theme.",
+  "pub_date": "2026-12-06T19:28:01.332Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVqdzdDM1RoYlhIbFN6MDhmTUJINmdKd0RxNDRINUppVkVhVzFpWWhxWjFyYmZrNkE5SWU5MlZkWEl1QkRTeEhaQW8zWXVXVjYxZUxXUDZqZDNOK3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0MzQyCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzkxLjAKR0lHSXhEN1VEdnpDUS92THIxN1N2VWJhM1IwWjlNSHJieXNVbHlKU0RCMkNKR3B3M2NjTXFuVWtaK0lnTEhBWWozZmlUMWt0K0lCS2tONWNSeWVrQVE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.391.0/Habits-1.391.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcS9iZGxyMkdVcXlaM0hvODlEUkZ3TzFVMDE2cGw2RlVTQ2dQUTh0bGRIUEpGQldpaVlJQ1hLU013T3pXM1RRMEE0NVhvZW5MQys3djBFUGkvT2VtSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg1MjQxCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzkyLjAKc2RFOWhuVzhJSzZOdFNjU2lFaTRvMmlTWGhKYUZnelpHSHRSZ2JibjV5d3NRaWMyMExWNmY3V1VXL1dyU3IwdThTSXR1ZGNxYmhUUUM4eFh3T3V6Q1E9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.392.0/Habits-1.392.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVqdzdDM1RoYlhIbFN6MDhmTUJINmdKd0RxNDRINUppVkVhVzFpWWhxWjFyYmZrNkE5SWU5MlZkWEl1QkRTeEhaQW8zWXVXVjYxZUxXUDZqZDNOK3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0MzQyCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzkxLjAKR0lHSXhEN1VEdnpDUS92THIxN1N2VWJhM1IwWjlNSHJieXNVbHlKU0RCMkNKR3B3M2NjTXFuVWtaK0lnTEhBWWozZmlUMWt0K0lCS2tONWNSeWVrQVE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.391.0/Habits-1.391.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcS9iZGxyMkdVcXlaM0hvODlEUkZ3TzFVMDE2cGw2RlVTQ2dQUTh0bGRIUEpGQldpaVlJQ1hLU013T3pXM1RRMEE0NVhvZW5MQys3djBFUGkvT2VtSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg1MjQxCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzkyLjAKc2RFOWhuVzhJSzZOdFNjU2lFaTRvMmlTWGhKYUZnelpHSHRSZ2JibjV5d3NRaWMyMExWNmY3V1VXL1dyU3IwdThTSXR1ZGNxYmhUUUM4eFh3T3V6Q1E9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.392.0/Habits-1.392.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1391000,
-    "versionName": "0.1.391",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.391.0/Habits-1.391.0.apk",
+    "versionName": "0.1.392",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.392.0/Habits-1.392.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.391.0/Habits-1.391.0-web.zip",
-      "sha256": "a269e08ff1ab44552bcafa63b04d613b6b903a7c4bb183ce04847db03d62e947",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.392.0/Habits-1.392.0-web.zip",
+      "sha256": "d3ade701cefc99964e8227c3fe980ec2d9ee1f05e24b1314b26ad3ec14394a74",
       "minBuild": 1391000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.391.0/Habits-1.391.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.391.0/Habits-1.391.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.392.0/Habits-1.392.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.392.0/Habits-1.392.0.apk"
   }
 }

@@ -1,29 +1,29 @@
 {
-  "version": "1.380.0",
-  "notes": "Sign-in screen now matches setup",
-  "pub_date": "2026-12-06T01:07:52.395Z",
+  "version": "1.381.0",
+  "notes": "New partner card with an agreed streak goal, habit settings as tiles, tidier Manage habits, journal page cards",
+  "pub_date": "2026-12-06T01:41:51.920Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStEdzdPQ1NhY2Z4cEZOekFmWFlabWRRZ2k5Y3hYeVlBYmdZK2pYb3R6ODdUZytUT05mMGM2SzR6VlE1VDFFS1RVSkM5TG1FQkE0K01mNkZlc2h5ZHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE5MjI4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgwLjAKYmd0OXYzdE1neC9tV3ZVM09OeXlQcUNCMXlQWTZkMUl1Zmc4cXJkdkFTVjRvY1d5eDJYd3lxd21QQk10K1lQbFdXc2Q3T1pBenBWVWQ4RTlvV1JjQ1E9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.380.0/Habits-1.380.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlTRC8vZmV3WVVOU3hnaEM0TXJtUmJWWGR2Z3hjTHBXUWFuQ00vWjhLK3kyMFliK3lyS254VUIraUNOcXJwc3Q0aVBEOTlmMC9XUGpkTExwSG55c0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxMjY5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgxLjAKL3lxSXF3SjlESlBvNzFkVnFTY3ErTTJZYTZqbzdkTlhsUHpzTHpLb0dnV05PZVpXUURhdTZ6a1owWitqYmI5RW1ITk96OUxvYTJMZTY4Z0FKV04vQ1E9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStEdzdPQ1NhY2Z4cEZOekFmWFlabWRRZ2k5Y3hYeVlBYmdZK2pYb3R6ODdUZytUT05mMGM2SzR6VlE1VDFFS1RVSkM5TG1FQkE0K01mNkZlc2h5ZHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE5MjI4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgwLjAKYmd0OXYzdE1neC9tV3ZVM09OeXlQcUNCMXlQWTZkMUl1Zmc4cXJkdkFTVjRvY1d5eDJYd3lxd21QQk10K1lQbFdXc2Q3T1pBenBWVWQ4RTlvV1JjQ1E9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.380.0/Habits-1.380.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlTRC8vZmV3WVVOU3hnaEM0TXJtUmJWWGR2Z3hjTHBXUWFuQ00vWjhLK3kyMFliK3lyS254VUIraUNOcXJwc3Q0aVBEOTlmMC9XUGpkTExwSG55c0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxMjY5CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzgxLjAKL3lxSXF3SjlESlBvNzFkVnFTY3ErTTJZYTZqbzdkTlhsUHpzTHpLb0dnV05PZVpXUURhdTZ6a1owWitqYmI5RW1ITk96OUxvYTJMZTY4Z0FKV04vQ1E9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1375000,
-    "versionName": "0.1.380",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.380.0/Habits-1.380.0.apk",
+    "versionName": "0.1.381",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.380.0/Habits-1.380.0-web.zip",
-      "sha256": "24ac8f165983f341e04c13b83820caa106a78c7620bc241e216220d55cfdf25a",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0-web.zip",
+      "sha256": "1329698c51320b7c2c3cbf6178a7c52973730be5c9e47a98871dbc5350d09adf",
       "minBuild": 1375000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.380.0/Habits-1.380.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.380.0/Habits-1.380.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.381.0/Habits-1.381.0.apk"
   }
 }

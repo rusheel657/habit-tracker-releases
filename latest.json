@@ -1,29 +1,29 @@
 {
-  "version": "1.377.0",
-  "notes": "Glass edge on every card",
-  "pub_date": "2026-12-05T22:59:26.822Z",
+  "version": "1.378.0",
+  "notes": "Shared goals, new goal sheet, Today tiles",
+  "pub_date": "2026-12-06T00:14:57.008Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXpoM0UyRnl4UXl0Ynh2cklHRmpYMUJUZVc1SnZ6MXQ4WWR3endQOTM0K01iV0djdkI1SVAybnljZkhEdnpXYlNhZ0NFeFBjeTFjQkFRUWFRTlJrclFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTExNTIwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzc3LjAKRHAzL1JyeHdKT0lTcG04R1JEMmp2UHpYRXNZeHBYdXpMalZQQkVFSDRsQXpXQU5PZXoxOVpHYm5XcHM2UTU1UmRDUytHQVZmWThIdmYreTE4NTlIQUE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.377.0/Habits-1.377.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXhHK0p3bTIwQUNKRkp2ZndGcDdoS0JlRERWYzVxbm8wVXF1WVlhYW0wQkFQQ0NQT3RjUURQcnZUMVNSaGQwWFZiSHhMUE01VERYT3BDZWxuM042TGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE2MDUwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzc4LjAKbHFhbk8wdXZqbkRqais1YVFpLy9kUDBjdWdoaDdVU3RQd3NlcythLzdPR0o0MG9KUVFMKzN6TjZNekZxQ2RkUXpVVFM5Y3Frekd0V3k2L2s0aFMrQ2c9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.378.0/Habits-1.378.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXpoM0UyRnl4UXl0Ynh2cklHRmpYMUJUZVc1SnZ6MXQ4WWR3endQOTM0K01iV0djdkI1SVAybnljZkhEdnpXYlNhZ0NFeFBjeTFjQkFRUWFRTlJrclFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTExNTIwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzc3LjAKRHAzL1JyeHdKT0lTcG04R1JEMmp2UHpYRXNZeHBYdXpMalZQQkVFSDRsQXpXQU5PZXoxOVpHYm5XcHM2UTU1UmRDUytHQVZmWThIdmYreTE4NTlIQUE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.377.0/Habits-1.377.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXhHK0p3bTIwQUNKRkp2ZndGcDdoS0JlRERWYzVxbm8wVXF1WVlhYW0wQkFQQ0NQT3RjUURQcnZUMVNSaGQwWFZiSHhMUE01VERYT3BDZWxuM042TGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE2MDUwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzc4LjAKbHFhbk8wdXZqbkRqais1YVFpLy9kUDBjdWdoaDdVU3RQd3NlcythLzdPR0o0MG9KUVFMKzN6TjZNekZxQ2RkUXpVVFM5Y3Frekd0V3k2L2s0aFMrQ2c9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.378.0/Habits-1.378.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1375000,
-    "versionName": "0.1.377",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.377.0/Habits-1.377.0.apk",
+    "versionName": "0.1.378",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.378.0/Habits-1.378.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.377.0/Habits-1.377.0-web.zip",
-      "sha256": "fca3901fba44389383868470d62f222cd8ec687c0fb97dceb9166b883f0b58c5",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.378.0/Habits-1.378.0-web.zip",
+      "sha256": "90bdfc88da8717b70ef18ae3d7ad8c2ca80e6641f1eb10d0a7074f7201be963f",
       "minBuild": 1375000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.377.0/Habits-1.377.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.377.0/Habits-1.377.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.378.0/Habits-1.378.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.378.0/Habits-1.378.0.apk"
   }
 }

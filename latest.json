@@ -1,29 +1,29 @@
 {
-  "version": "1.405.0",
-  "notes": "You and Settings split, Levels graph, swipe to close, Journal prompt titles, posts edge to edge, Runi chat tools, iPhone video fix, Android alarm over apps",
-  "pub_date": "2026-12-07T18:42:45.099Z",
+  "version": "1.406.0",
+  "notes": "iPhone alarm: mission shows at once when the app is open; starting it stops the ringing",
+  "pub_date": "2026-12-07T18:48:07.763Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVpRUlqSDRidTNmUThZU2xUQmc4WWR1OWtlMUxJeFloKzNEWUhjaVVFMkUraFcrTUt0ZmtzeGo2VUxuNUVhM004YjVTMWxmMkJsTmpPc3Fha2tBM0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4OTAyCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA1LjAKd3U4Z256QkZ5Sm9jZTUveU1zUlBrVHBWTElhUzlZTWVrZ2xlaWNCTEFjTXlPR0g3VXBGWHI2enpaZkVSRlVzb3F5ZTRTeGV0ditJblZoNkFqQXd1QkE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.405.0/Habits-1.405.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTBkdlk1Y05lYjllWVFSa2xhQUtQODdlRm9GV09SN0Zrdlk1ZDFUTmtjY3ZBaFFCam9jU0NFVDdDaEZDZXRBOUFHa0Yvbi9xSGgvZytZVmt3TEEzdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5MjM3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA2LjAKS3YrTGpIM0M4YTVqUFFPTk9xZktsQnJMd09SVzNHOGZsbUFVRmtHUGhKSUZKS0NEbHcyd1BnWHdLMmZVR0s3a2RoNlJTVDM3TVcyN3NvYzhjcGN4QXc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVpRUlqSDRidTNmUThZU2xUQmc4WWR1OWtlMUxJeFloKzNEWUhjaVVFMkUraFcrTUt0ZmtzeGo2VUxuNUVhM004YjVTMWxmMkJsTmpPc3Fha2tBM0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4OTAyCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA1LjAKd3U4Z256QkZ5Sm9jZTUveU1zUlBrVHBWTElhUzlZTWVrZ2xlaWNCTEFjTXlPR0g3VXBGWHI2enpaZkVSRlVzb3F5ZTRTeGV0ditJblZoNkFqQXd1QkE9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.405.0/Habits-1.405.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTBkdlk1Y05lYjllWVFSa2xhQUtQODdlRm9GV09SN0Zrdlk1ZDFUTmtjY3ZBaFFCam9jU0NFVDdDaEZDZXRBOUFHa0Yvbi9xSGgvZytZVmt3TEEzdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5MjM3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA2LjAKS3YrTGpIM0M4YTVqUFFPTk9xZktsQnJMd09SVzNHOGZsbUFVRmtHUGhKSUZKS0NEbHcyd1BnWHdLMmZVR0s3a2RoNlJTVDM3TVcyN3NvYzhjcGN4QXc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1405000,
-    "versionName": "0.1.405",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.405.0/Habits-1.405.0.apk",
+    "versionName": "0.1.406",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.405.0/Habits-1.405.0-web.zip",
-      "sha256": "6ba005ae3c3e938a1cf43effd5fa2d0cfe7988ed51c99f194173ac12eff9d920",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0-web.zip",
+      "sha256": "fd52f965ec1c222f392d9efbb4d8fb9776e7de0f7d2128088b845c7434890f90",
       "minBuild": 1405000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.405.0/Habits-1.405.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.405.0/Habits-1.405.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0.apk"
   }
 }

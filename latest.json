@@ -1,34 +1,29 @@
 {
-  "version": "1.401.0",
-  "notes": "Atlas info page with usage, longer split-up replies, free answers, Daylight dots",
-  "pub_date": "2026-12-07T13:52:28.790Z",
+  "version": "1.402.0",
+  "notes": "Atlas settings sheet, quote and plan cards, shorter replies, more solid tab bar",
+  "pub_date": "2026-12-07T14:19:52.938Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXk5bHFVTHZwQVhtYVJhalBydWRTM2xSQVhQbERVYThWZWNBdkhyMFhmRzhxQkQ5MmJRdnVXM3VpeTVtNnB0ZGNDOGZFNHkzeXJ2OHI1NVlSREh0bkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUxNTExCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDAxLjAKVWVVZUJPSXVYUHZGdVBRdWxYMnYyZHpCNWczaTdQUGVSWXBwd0RqOXdCdkVBelNGcHg4Wlh5dXpBU0hZV2h0anhwSXN4WGhwN2lCUkNoWmwzRjBSRGc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcThiYkFidGJWM3MwRkQ1cFRERlhjTFhXaXEzcUZUbHNkL0NDUVM2ZGIrZkVSZjllT0ZrOU1jSHhEdi9HTTV4Ui8xdm5XNVFrL3JsUFNzaVRrVEM4UkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUzMTU0CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDAyLjAKNTh3MHN6Y3hPVisra2ZHVXJJeUtoMkM2YWhWNTFnQ29yWFNQVGR6RDZGNHlDWUZrY1MvckN5eWhCYXNyeStPSkxIU3FiS3dCbkpYQUxOem9qOTN4Q3c9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.402.0/Habits-1.402.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXk5bHFVTHZwQVhtYVJhalBydWRTM2xSQVhQbERVYThWZWNBdkhyMFhmRzhxQkQ5MmJRdnVXM3VpeTVtNnB0ZGNDOGZFNHkzeXJ2OHI1NVlSREh0bkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUxNTExCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDAxLjAKVWVVZUJPSXVYUHZGdVBRdWxYMnYyZHpCNWczaTdQUGVSWXBwd0RqOXdCdkVBelNGcHg4Wlh5dXpBU0hZV2h0anhwSXN4WGhwN2lCUkNoWmwzRjBSRGc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0-mac-update.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcS8yOUY0RXdtMTJsR2VUdWNoUG1rcUw4bDFQWCtZRXBHajVpWWE5Q1dIL0dJZHVVOFBDZmdmS3lCanVGMTFibC9QUStPVllHRGpZanFraXhiRERtcmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUxODg1CWZpbGU6UlNIYWJpdHNfMS40MDEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40MDEuMApJNURKRk1zSmVPQWhhcHZITVNBYVdYOStVUUk0dzh4dzlGS1NaOUs3R3UrTjRnS0IzdXFQNFE5NDU1MTZ1Tm9UZ2IvK2d2c0ZEMDFRbmtwMHRpQ3JBdz09Cg==",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcThiYkFidGJWM3MwRkQ1cFRERlhjTFhXaXEzcUZUbHNkL0NDUVM2ZGIrZkVSZjllT0ZrOU1jSHhEdi9HTTV4Ui8xdm5XNVFrL3JsUFNzaVRrVEM4UkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUzMTU0CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDAyLjAKNTh3MHN6Y3hPVisra2ZHVXJJeUtoMkM2YWhWNTFnQ29yWFNQVGR6RDZGNHlDWUZrY1MvckN5eWhCYXNyeStPSkxIU3FiS3dCbkpYQUxOem9qOTN4Q3c9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.402.0/Habits-1.402.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1400000,
-    "versionName": "0.1.401",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0.apk",
+    "versionName": "0.1.402",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.402.0/Habits-1.402.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0-web.zip",
-      "sha256": "0ff151f8b33986544a28c1e58c93d2396f865ac0313945596c98baa5911a0a1a",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.402.0/Habits-1.402.0-web.zip",
+      "sha256": "c2e20d992ece19525d6b2c33147a0099a9650ac2a22399e99f737ca962128ff4",
       "minBuild": 1400000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0.apk",
-    "windows": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.401.0/Habits-1.401.0-setup.exe"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.402.0/Habits-1.402.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.402.0/Habits-1.402.0.apk"
   }
 }

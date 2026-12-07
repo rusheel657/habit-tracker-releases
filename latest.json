@@ -1,29 +1,29 @@
 {
-  "version": "1.408.0",
-  "notes": "Level-up screen no longer repeats across devices; sun at night on Daylight; XP per name colour",
-  "pub_date": "2026-12-07T19:10:32.990Z",
+  "version": "1.409.0",
+  "notes": "Runi Today card, Journal template fix, Pomodoro stopwatch fixes",
+  "pub_date": "2026-12-07T19:22:36.411Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXozcEVMb0g5RGU1QWxXSFAxVkg0VHVyS2NjL3BPbE5XYUIzaEpPNm1QbzRzMm9iclNZWlZ1MHNEYWNUeHE3SUJHem9yY2Vrako4c0tvOFIrdWQ1OHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcwNTcyCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA4LjAKN1VRSTBrMlFMYUpsY044cXVLUW4wY3d5dmhIb3paS2REaVZUYzZPT2h6cDBpaXB4cGxUM0lWK1hPNUtJWUExdXN2WkJBOU5tYTF4dFdyeVA2L0ZCQ3c9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.408.0/Habits-1.408.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVCVXU3TjFGZEdTS084U3BMT1FSNGtDYnlueGVNS2NVdzZveWI1K2t4WVhIc0t0TW5EV2UwR2lEVDFtN2lYL1FIc0NpWnZmdStxUEc3ZmdsWXpMbUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcxMjk3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA5LjAKQ0liY3AxeEp1T1d0ZkRmSkJrSDlKS3h4Z05Calp0WHBMWkhsNFRrOFVJcEo4OHd3SjcyVVVaTCtJWFdVckZReTBaRHE5UElHL1FEc1RJL2IwZmpURHc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.409.0/Habits-1.409.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXozcEVMb0g5RGU1QWxXSFAxVkg0VHVyS2NjL3BPbE5XYUIzaEpPNm1QbzRzMm9iclNZWlZ1MHNEYWNUeHE3SUJHem9yY2Vrako4c0tvOFIrdWQ1OHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcwNTcyCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA4LjAKN1VRSTBrMlFMYUpsY044cXVLUW4wY3d5dmhIb3paS2REaVZUYzZPT2h6cDBpaXB4cGxUM0lWK1hPNUtJWUExdXN2WkJBOU5tYTF4dFdyeVA2L0ZCQ3c9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.408.0/Habits-1.408.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTVCVXU3TjFGZEdTS084U3BMT1FSNGtDYnlueGVNS2NVdzZveWI1K2t4WVhIc0t0TW5EV2UwR2lEVDFtN2lYL1FIc0NpWnZmdStxUEc3ZmdsWXpMbUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcxMjk3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA5LjAKQ0liY3AxeEp1T1d0ZkRmSkJrSDlKS3h4Z05Calp0WHBMWkhsNFRrOFVJcEo4OHd3SjcyVVVaTCtJWFdVckZReTBaRHE5UElHL1FEc1RJL2IwZmpURHc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.409.0/Habits-1.409.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1405000,
-    "versionName": "0.1.408",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.408.0/Habits-1.408.0.apk",
+    "versionName": "0.1.409",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.409.0/Habits-1.409.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.408.0/Habits-1.408.0-web.zip",
-      "sha256": "406137fda0999bd423e28749694778d80f462ec61576c1a0e9592f941d239038",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.409.0/Habits-1.409.0-web.zip",
+      "sha256": "40908819257d3406e81c1c7eecbdf99ef8c71cf4ef94bca8553364aaa4916a3d",
       "minBuild": 1405000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.408.0/Habits-1.408.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.408.0/Habits-1.408.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.409.0/Habits-1.409.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.409.0/Habits-1.409.0.apk"
   }
 }

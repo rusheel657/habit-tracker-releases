@@ -1,29 +1,29 @@
 {
-  "version": "1.406.0",
-  "notes": "iPhone alarm: mission shows at once when the app is open; starting it stops the ringing",
-  "pub_date": "2026-12-07T18:48:07.763Z",
+  "version": "1.407.0",
+  "notes": "Level-ups celebrate once",
+  "pub_date": "2026-12-07T19:00:41.105Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTBkdlk1Y05lYjllWVFSa2xhQUtQODdlRm9GV09SN0Zrdlk1ZDFUTmtjY3ZBaFFCam9jU0NFVDdDaEZDZXRBOUFHa0Yvbi9xSGgvZytZVmt3TEEzdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5MjM3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA2LjAKS3YrTGpIM0M4YTVqUFFPTk9xZktsQnJMd09SVzNHOGZsbUFVRmtHUGhKSUZKS0NEbHcyd1BnWHdLMmZVR0s3a2RoNlJTVDM3TVcyN3NvYzhjcGN4QXc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXprTVlKb1ZQRDZhUThUVVdZbGZBcFVuM3U4TnBhb1hmSDAyTFkzZG9CeVF5ZzhYMG9QSDNXYmxGd21PdWtlVDNsdUdvbXBWZ3RFNFd1NVZ5S2JIVXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5OTg4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA3LjAKUk9HWVZhK2V2dndVUEpEZi9vL005eUQrbUttWkw3OFk4b3cyQTA5NW5CRHVqWHlFRUw3RWhKVmtTVnoxQnJmaVB2ODYvNjBwUGJRMnNGY3czNWZsQ0E9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.407.0/Habits-1.407.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTBkdlk1Y05lYjllWVFSa2xhQUtQODdlRm9GV09SN0Zrdlk1ZDFUTmtjY3ZBaFFCam9jU0NFVDdDaEZDZXRBOUFHa0Yvbi9xSGgvZytZVmt3TEEzdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5MjM3CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA2LjAKS3YrTGpIM0M4YTVqUFFPTk9xZktsQnJMd09SVzNHOGZsbUFVRmtHUGhKSUZKS0NEbHcyd1BnWHdLMmZVR0s3a2RoNlJTVDM3TVcyN3NvYzhjcGN4QXc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXprTVlKb1ZQRDZhUThUVVdZbGZBcFVuM3U4TnBhb1hmSDAyTFkzZG9CeVF5ZzhYMG9QSDNXYmxGd21PdWtlVDNsdUdvbXBWZ3RFNFd1NVZ5S2JIVXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5OTg4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDA3LjAKUk9HWVZhK2V2dndVUEpEZi9vL005eUQrbUttWkw3OFk4b3cyQTA5NW5CRHVqWHlFRUw3RWhKVmtTVnoxQnJmaVB2ODYvNjBwUGJRMnNGY3czNWZsQ0E9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.407.0/Habits-1.407.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1405000,
-    "versionName": "0.1.406",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0.apk",
+    "versionName": "0.1.407",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.407.0/Habits-1.407.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0-web.zip",
-      "sha256": "fd52f965ec1c222f392d9efbb4d8fb9776e7de0f7d2128088b845c7434890f90",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.407.0/Habits-1.407.0-web.zip",
+      "sha256": "e5d878db1b777bb3d8b4fc15b471fec602a5bc553f022a7b2c69fe3fe8a8466d",
       "minBuild": 1405000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.406.0/Habits-1.406.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.407.0/Habits-1.407.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.407.0/Habits-1.407.0.apk"
   }
 }

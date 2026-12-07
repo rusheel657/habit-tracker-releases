@@ -1,29 +1,29 @@
 {
-  "version": "1.397.0",
-  "notes": "Fixed: the Lightning theme no longer covers the whole app",
-  "pub_date": "2026-12-07T03:34:21.829Z",
+  "version": "1.398.0",
+  "notes": "New Glass special theme; tab bar is glass in every theme; glass sliders removed",
+  "pub_date": "2026-12-07T04:00:10.610Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStDQ3dtM002QWtrdlBjRWFleXhld3FrcVBGUjc2UWpMRVNlL2tzMkNQaU9kNm9FUkxEeUxwVTNwWXRjdlB3Ykl3cXdtaEFQMzIvN2xSK3JjeEFnaHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE0NDE1CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk3LjAKMUpUSmpOTDduV2d0dlJsUlZmUFVpTnF0a2lXbmlpTW1QaC9QbGJSSzNyeFlXODRTWFJNWjUxaytOVUI2cjNDQmJlYmlZWGE2WkxpekJPUEx4Z0NVQWc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.397.0/Habits-1.397.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTF0WW4rYkFkN0NweUV6TGRtOS9oS3FtOURENzQ0RVdOVERQNk9uYm9DRjlUZFFicHgxazhLVTRCbHU0VDdReXB0TTJsUEJtNVB5NzlkNHlQdHJXUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE1OTcwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk4LjAKZUN0VVZoa3FhUkkrK0wwaVFUbzhPRVVEY1h5dlJsNzFZSlhCYzhVVlpTVUlrQlpORmRWMGFBUzFuZ2FxYnBXNjVNQ3JjVjBxSUkwenBMK01KY05CQVE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.398.0/Habits-1.398.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcStDQ3dtM002QWtrdlBjRWFleXhld3FrcVBGUjc2UWpMRVNlL2tzMkNQaU9kNm9FUkxEeUxwVTNwWXRjdlB3Ykl3cXdtaEFQMzIvN2xSK3JjeEFnaHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE0NDE1CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk3LjAKMUpUSmpOTDduV2d0dlJsUlZmUFVpTnF0a2lXbmlpTW1QaC9QbGJSSzNyeFlXODRTWFJNWjUxaytOVUI2cjNDQmJlYmlZWGE2WkxpekJPUEx4Z0NVQWc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.397.0/Habits-1.397.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTF0WW4rYkFkN0NweUV6TGRtOS9oS3FtOURENzQ0RVdOVERQNk9uYm9DRjlUZFFicHgxazhLVTRCbHU0VDdReXB0TTJsUEJtNVB5NzlkNHlQdHJXUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE1OTcwCWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuMzk4LjAKZUN0VVZoa3FhUkkrK0wwaVFUbzhPRVVEY1h5dlJsNzFZSlhCYzhVVlpTVUlrQlpORmRWMGFBUzFuZ2FxYnBXNjVNQ3JjVjBxSUkwenBMK01KY05CQVE9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.398.0/Habits-1.398.0-mac-update.app.tar.gz"
     }
   },
   "android": {
     "versionCode": 1395000,
-    "versionName": "0.1.397",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.397.0/Habits-1.397.0.apk",
+    "versionName": "0.1.398",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.398.0/Habits-1.398.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.397.0/Habits-1.397.0-web.zip",
-      "sha256": "337280adea5ac269123e2c56893b29a5e1aa349c006e04ab5b8df25f166f830d",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.398.0/Habits-1.398.0-web.zip",
+      "sha256": "a55ccb977f6c37ecb58b49fa5f8aba1d147d041095ae4dacd9307fda27edc389",
       "minBuild": 1395000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.397.0/Habits-1.397.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.397.0/Habits-1.397.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.398.0/Habits-1.398.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.398.0/Habits-1.398.0.apk"
   }
 }

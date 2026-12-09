@@ -1,29 +1,29 @@
 {
-  "version": "1.413.0",
-  "notes": "Draw and stickers on posts, new post card, dock editing, Today streak island, voice messages, polls, text size",
-  "pub_date": "2026-12-09T20:18:31.587Z",
+  "version": "1.414.0",
+  "notes": "Big and small text sends at the size you picked, Partners under the week strip, Runi AI button",
+  "pub_date": "2026-12-09T21:35:44.909Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXg5NW85MFEya0t4MWFVQ054K0J2RU43SnN5dzNwR1ZBc2ZMbUhaNHozNFFEcks4eEJCa3QyZ0ZtR0V2eTkrdDZRUVRZcDFvYWtoVytVUmp6VjFnRHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3MzU0CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDEzLjAKS2JEcDJqUDVYd1FIRVBxUDIyT0xtdVpQL0pRRW1qNVFSd3BNN1VjYUpjZUpKL3JOSDZCc3J6bk9rbElkUUs0VVQzQUtsMEs4Z1o3ZVk5OWR4cFBZQWc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.413.0/Habits-1.413.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlPNnBxUkFLQ0c2WExhejIvVkt1YzJpMVdXeUN3TDRBanZQRmRVenk0V3dkNG9DeEdEOVBNWUxDdTFxWHAyRURUaDNjenFUbUg2M25PTDcrWmI2Rnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyMDk4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDE0LjAKbnRxWHdvRnBod1E0MUJPelBGbHl3NS9ld0JWbTZtbDZ5RnlBUXpONHUwUno5eUdZU1FqZTZNWStqZEhuWFppUC9RcFllZ05ia0I3SXBCQy9RZ25aRHc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0-mac-update.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcXg5NW85MFEya0t4MWFVQ054K0J2RU43SnN5dzNwR1ZBc2ZMbUhaNHozNFFEcks4eEJCa3QyZ0ZtR0V2eTkrdDZRUVRZcDFvYWtoVytVUmp6VjFnRHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3MzU0CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDEzLjAKS2JEcDJqUDVYd1FIRVBxUDIyT0xtdVpQL0pRRW1qNVFSd3BNN1VjYUpjZUpKL3JOSDZCc3J6bk9rbElkUUs0VVQzQUtsMEs4Z1o3ZVk5OWR4cFBZQWc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.413.0/Habits-1.413.0-mac-update.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlPNnBxUkFLQ0c2WExhejIvVkt1YzJpMVdXeUN3TDRBanZQRmRVenk0V3dkNG9DeEdEOVBNWUxDdTFxWHAyRURUaDNjenFUbUg2M25PTDcrWmI2Rnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyMDk4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDE0LjAKbnRxWHdvRnBod1E0MUJPelBGbHl3NS9ld0JWbTZtbDZ5RnlBUXpONHUwUno5eUdZU1FqZTZNWStqZEhuWFppUC9RcFllZ05ia0I3SXBCQy9RZ25aRHc9PQo=",
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0-mac-update.app.tar.gz"
     }
   },
   "android": {
-    "versionCode": 1413000,
-    "versionName": "0.1.413",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.413.0/Habits-1.413.0.apk",
+    "versionCode": 1414000,
+    "versionName": "0.1.414",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0.apk",
     "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.413.0/Habits-1.413.0-web.zip",
-      "sha256": "a5742ca1fcf18a11a62c4004c53e9a5ae2982d89e5326ec96978b26fad653a19",
-      "minBuild": 1413000
+      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0-web.zip",
+      "sha256": "2859697596e5584c194026a736fecb7d2795d8aa0eceaff18813394b33488419",
+      "minBuild": 1414000
     }
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.413.0/Habits-1.413.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.413.0/Habits-1.413.0.apk"
+    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0.dmg",
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0.apk"
   }
 }

@@ -1,29 +1,14 @@
 {
-  "version": "1.414.0",
-  "notes": "Big and small text sends at the size you picked, Partners under the week strip, Runi AI button",
-  "pub_date": "2026-12-09T21:35:44.909Z",
-  "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlPNnBxUkFLQ0c2WExhejIvVkt1YzJpMVdXeUN3TDRBanZQRmRVenk0V3dkNG9DeEdEOVBNWUxDdTFxWHAyRURUaDNjenFUbUg2M25PTDcrWmI2Rnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyMDk4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDE0LjAKbnRxWHdvRnBod1E0MUJPelBGbHl3NS9ld0JWbTZtbDZ5RnlBUXpONHUwUno5eUdZU1FqZTZNWStqZEhuWFppUC9RcFllZ05ia0I3SXBCQy9RZ25aRHc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0-mac-update.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbUpmTjBQbXBNcTlPNnBxUkFLQ0c2WExhejIvVkt1YzJpMVdXeUN3TDRBanZQRmRVenk0V3dkNG9DeEdEOVBNWUxDdTFxWHAyRURUaDNjenFUbUg2M25PTDcrWmI2Rnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyMDk4CWZpbGU6UlNIYWJpdHMuYXBwLnRhci5negl2ZXJzaW9uOjEuNDE0LjAKbnRxWHdvRnBod1E0MUJPelBGbHl3NS9ld0JWbTZtbDZ5RnlBUXpONHUwUno5eUdZU1FqZTZNWStqZEhuWFppUC9RcFllZ05ia0I3SXBCQy9RZ25aRHc9PQo=",
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0-mac-update.app.tar.gz"
-    }
-  },
+  "version": "2.1.0",
+  "notes": "The brand-new RSHabits for Android: a fresh look, Runi, new widgets, and everything from the iPhone app",
+  "pub_date": "2026-12-26T13:34:04.587Z",
+  "platforms": {},
   "android": {
-    "versionCode": 1414000,
-    "versionName": "0.1.414",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0.apk",
-    "bundle": {
-      "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0-web.zip",
-      "sha256": "2859697596e5584c194026a736fecb7d2795d8aa0eceaff18813394b33488419",
-      "minBuild": 1414000
-    }
+    "versionCode": 2001000,
+    "versionName": "has a brand-new app. Sign in again after the switch. It",
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.0/Habits-2.1.0.apk"
   },
   "downloads": {
-    "mac": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0.dmg",
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v1.414.0/Habits-1.414.0.apk"
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.0/Habits-2.1.0.apk"
   }
 }

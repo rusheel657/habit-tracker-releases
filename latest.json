@@ -1,14 +1,14 @@
 {
-  "version": "2.1.0",
-  "notes": "The brand-new RSHabits for Android: a fresh look, Runi, new widgets, and everything from the iPhone app",
-  "pub_date": "2026-12-26T13:34:04.587Z",
+  "version": "2.1.1",
+  "notes": "Daily quests with a gem chest, bad day mode with tiny habits, and a monthly recap to share. Also a panic button in You, drag to reorder sections, smoother chats, and fixes for proofs and times-a-week habits.",
+  "pub_date": "2026-12-27T13:50:31.522Z",
   "platforms": {},
   "android": {
-    "versionCode": 2001000,
+    "versionCode": 2001001,
     "versionName": "has a brand-new app. Sign in again after the switch. It",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.0/Habits-2.1.0.apk"
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.1/Habits-2.1.1.apk"
   },
   "downloads": {
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.0/Habits-2.1.0.apk"
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.1/Habits-2.1.1.apk"
   }
 }

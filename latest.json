@@ -1,14 +1,14 @@
 {
-  "version": "2.1.2",
-  "notes": "Small improvements behind the scenes.",
-  "pub_date": "2026-12-30T17:58:25.600Z",
+  "version": "2.2.0",
+  "notes": "A new look: Peach is the default theme, every theme has calmer colours and flat cards, and setup opens with Runi. Daily quests is a button at the top of Goals.",
+  "pub_date": "2026-12-31T23:35:39.886Z",
   "platforms": {},
   "android": {
-    "versionCode": 2001002,
+    "versionCode": 2002000,
     "versionName": "has a brand-new app. Sign in again after the switch. It",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.2/Habits-2.1.2.apk"
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.2.0/Habits-2.2.0.apk"
   },
   "downloads": {
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.1.2/Habits-2.1.2.apk"
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.2.0/Habits-2.2.0.apk"
   }
 }

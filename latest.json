@@ -1,14 +1,14 @@
 {
-  "version": "2.2.0",
-  "notes": "A new look: Peach is the default theme, every theme has calmer colours and flat cards, and setup opens with Runi. Daily quests is a button at the top of Goals.",
-  "pub_date": "2026-12-31T23:35:39.886Z",
+  "version": "2.3.0",
+  "notes": "Habits can repeat every few days, from every 2 to every 30. Pages habits count to their own number, calorie and weight habits are read properly, and your birthday is no longer asked for twice.",
+  "pub_date": "2027-01-01T17:27:31.445Z",
   "platforms": {},
   "android": {
-    "versionCode": 2002000,
+    "versionCode": 2003000,
     "versionName": "has a brand-new app. Sign in again after the switch. It",
-    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.2.0/Habits-2.2.0.apk"
+    "url": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.3.0/Habits-2.3.0.apk"
   },
   "downloads": {
-    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.2.0/Habits-2.2.0.apk"
+    "android": "https://github.com/rusheel657/habit-tracker-releases/releases/download/v2.3.0/Habits-2.3.0.apk"
   }
 }
